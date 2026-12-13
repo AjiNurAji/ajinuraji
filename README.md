@@ -71,7 +71,7 @@ I am **Aji Nur Aji**, an informatics student and developer based in Indonesia. I
 
 ### 🎁 GitHub Wrapped 2026
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=AjiNurAji&theme=0)](https://git-wrapped.com/profiles/AjiNurAji)
+[![@AjiNurAji's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=AjiNurAji&theme=0)](https://git-wrapped.com/2026/AjiNurAji)
 
 ---
 
